@@ -1,0 +1,29 @@
+# --- Full dataset & build artifacts (kept out of git) ---
+data/raw/            # full 64MB CSV — download via scripts/download_data.sh
+data/processed/      # generated train/test splits
+models/*.keras       # trained LSTM (regenerate by running the notebook/scripts)
+models/*.h5
+models/*.joblib      # trained sklearn baseline
+outputs/*.png        # generated plots (curated copies live in assets/)
+outputs/*.csv
+outputs/*.txt
+!outputs/.gitkeep
+
+# NOTE: data/sample/ and assets/ ARE committed on purpose (self-contained repo).
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Credentials ---
+kaggle.json
+.kaggle/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,12 @@
+# Core ML
+scikit-learn>=1.3        # TF-IDF + Logistic Regression baseline
+tensorflow>=2.15,<3.0    # LSTM model (use tensorflow-cpu if no GPU)
+numpy>=1.26
+pandas>=2.0
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.13
+
+# Optional: dataset download via Kaggle API
+kaggle>=1.6
